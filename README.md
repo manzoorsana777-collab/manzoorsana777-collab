@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there, I'm Sana Manzoor 👋
 
-<!--
-**manzoorsana777-collab/manzoorsana777-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **BS in Information Technology (BS IT)** | Mobile Application Developer & CS Enthusiast  
+📱 Focused on **Android Development**, **AI integration**, and clean software engineering
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I'm Working On
+- **Android Security & Alarm App:** Built in Android Studio with facial eye-open & smile detection, voice interaction, automated WhatsApp alerts, and intrusion photo capture on failed PIN/pattern attempts.
+- **Mobile & CS Projects:** Exploring intelligent features, practical UI/UX flows, and well-structured codebases.
+
+### 🛠️ Core Focus Areas
+- **Mobile:** Android (Android Studio), App Architecture & Security Features
+- **AI & CS:** Applied AI Concepts, Problem Solving, Software Fundamentals
+
+### 📫 Connect
+- **GitHub:** [@manzoorsana777-collab](https://github.com/manzoorsana777-collab)
+- **Email:** manzoorsana777@gmail.com
